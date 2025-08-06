@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.6s ease-out both;
+}
+
+.cyber-grid {
+  background-image: 
+    linear-gradient(rgba(180, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(180, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  animation: grid-move 20s linear infinite;
+}

@@ -1,0 +1,45 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment Variables
+.env
+.env.*
+
+# Virtual Environments
+myenv/
+env/
+ENV/
+
+# IDE/Editor Configs
+.vscode/
+.idea/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test Cache
+.pytest_cache/
+coverage/
+
+# SQLite Database (Optional: if you don't want db file in repo)
+*.sqlite3
+
+# FastAPI generated OpenAPI docs (optional)
+openapi.json
+
+# Jupyter Notebooks checkpoints (if any)
+.ipynb_checkpoints/
+
+# Miscellaneous
+*.bak
