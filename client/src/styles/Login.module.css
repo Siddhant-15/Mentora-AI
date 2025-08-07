@@ -12,13 +12,22 @@
   max-width: 400px;
   width: 100%;
   padding: 32px;
-  background-color: #000000;
   border-radius: 16px;
   border: 1px solid rgba(255, 255, 255, 0.15);
   box-shadow: 0 0 30px rgba(0, 123, 255, 0.25);
   backdrop-filter: blur(12px);
   animation: pulseGlow 4s ease-in-out infinite;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Modal-specific form styling */
+.modalForm {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  animation: none !important;
+  padding: 0 !important;
 }
 
 .title {
